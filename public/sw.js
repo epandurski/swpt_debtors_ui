@@ -1,5 +1,5 @@
 const appName = 'swpt-debtors-ui'
-const cacheName = `${appName}-v1.4.12`
+const cacheName = `${appName}-v1.4.13`
 const appFiles = [
   './',
   'index.html',

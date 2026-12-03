@@ -227,8 +227,11 @@
     on:MDCDialog:closed={unpeg}
     >
     <Title id="qrscan-title">
-      Scan the digital coin (QR code) of a well-known
-      currency{#if DEFAULT_PEG_ABBR && DEFAULT_PEG_COIN }, or use {DEFAULT_PEG_ABBR}{/if}
+      {#if DEFAULT_PEG_ABBR && DEFAULT_PEG_COIN }
+        Scan the digital coin (QR code) of a well-known currency, or use {DEFAULT_PEG_ABBR}
+      {:else}
+        Scan the digital coin (QR code) of a well-known currency
+      {/if}
     </Title>
     <Content id="qrscan-content">
       <QrScanner bind:hasFlash bind:result={coinUrl} {flashlightOn} />
