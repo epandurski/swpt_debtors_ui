@@ -226,7 +226,10 @@
     aria-describedby="qrscan-content"
     on:MDCDialog:closed={unpeg}
     >
-    <Title id="qrscan-title">Scan the digital coin of the well-known currency (QR code)</Title>
+    <Title id="qrscan-title">
+      Scan the digital coin (QR code) of a well-known
+      currency{#if DEFAULT_PEG_ABBR && DEFAULT_PEG_COIN }, or use {DEFAULT_PEG_ABBR}{/if}
+    </Title>
     <Content id="qrscan-content">
       <QrScanner bind:hasFlash bind:result={coinUrl} {flashlightOn} />
     </Content>

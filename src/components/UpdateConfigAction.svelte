@@ -264,9 +264,9 @@
               <HelperText slot="helper" persistent>
                 This will be displayed immediately after the amount
                 (e.g., "{amountToLocaleString(50000n, 100, 2)} {exampleAbbr}").
-                In most cases, this should be the abbreviation of the
-                currency in which you pay your taxes ("{exampleAbbr}"
-                for example).
+                In almost all cases, this should be the abbreviation
+                of the official currency in your country
+                ("{exampleAbbr}" for example).
               </HelperText>
             </Textfield>
           </Cell>
