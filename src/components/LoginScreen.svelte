@@ -51,10 +51,10 @@
     <Title>Welcome to {appConfig.siteTitle}!</Title>
     <Content>
       {appConfig.siteTitle} enables any business to create its own
-      digital currency (digital vouchers). Currency issuers are also
-      called <em>debtors</em>, and currency
-      holders <em>creditors</em>. This app connects you to our server,
-      which will create and manage your digital currency for you.
+      digital currency (digital vouchers). This app lets you create
+      and manage your currency on our servers. After you log in,
+      you’ll be asked to give the app permission to do this on your
+      behalf.
     </Content>
   </Paper>
 </div>
