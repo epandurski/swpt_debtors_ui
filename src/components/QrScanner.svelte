@@ -39,7 +39,7 @@
       scanner = new QrScanner(
         videoElement,
         onScannedValue,
-        { returnDetailedScanResult: true } as any,  // This is passed only to silence a deprecation warning.
+        { highlightScanRegion: true, returnDetailedScanResult: true } as any,
       )
       await scanner.start()
     } else {
