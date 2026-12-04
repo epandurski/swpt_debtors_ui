@@ -1,0 +1,39 @@
+/* Copper and slate: light theme for the bundled SMUI 4 stylesheet. */
+:root {
+  --mdc-theme-primary: #8d4b20;
+  --mdc-theme-secondary: #546e7a;
+  --mdc-theme-on-primary: #fff;
+  --mdc-theme-on-secondary: #fff;
+  --app-snackbar-action: #ffcc80;
+}
+
+/* These colors are fixed in material.min.css instead of using variables. */
+.mdc-text-field--focused:not(.mdc-text-field--disabled):not(.mdc-text-field--invalid) .mdc-floating-label,
+.mdc-select--focused:not(.mdc-select--disabled):not(.mdc-select--invalid) .mdc-floating-label {
+  color: var(--mdc-theme-primary);
+}
+
+.smui-button--color-secondary:not(:disabled),
+.smui-button--color-secondary:not(:disabled) .mdc-button__icon {
+  color: var(--mdc-theme-secondary);
+}
+
+.smui-button--color-secondary.mdc-button--raised:not(:disabled),
+.smui-button--color-secondary.mdc-button--unelevated:not(:disabled) {
+  background-color: var(--mdc-theme-secondary);
+  color: var(--mdc-theme-on-secondary);
+}
+
+.smui-button--color-secondary.mdc-button--raised:not(:disabled) .mdc-button__icon,
+.smui-button--color-secondary.mdc-button--unelevated:not(:disabled) .mdc-button__icon {
+  color: var(--mdc-theme-on-secondary);
+}
+
+.smui-button--color-secondary.mdc-button--outlined:not(:disabled) {
+  border-color: var(--mdc-theme-secondary);
+}
+
+/* Snackbar actions need a light color on their dark background. */
+.mdc-snackbar__action:not(:disabled) {
+  color: var(--app-snackbar-action);
+}
