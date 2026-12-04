@@ -8,6 +8,7 @@ const appFiles = [
   'global.css',
   'config.js',
   'material.min.css',
+  'theme.css',
   'material-icons.css',
   'fonts/material-icons.woff2',
   'fonts/Roboto_300.woff2',
